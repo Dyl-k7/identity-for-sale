@@ -1,7 +1,7 @@
 # Identity for sale
 
 ## Website
-Live website: (https://dyl-k7.github.io/identity-for-sale/)
+https://dyl-k7.github.io/identity-for-sale/
 
 ## Project description
 Identity for sale is my web art project that explores how social media and the internet influence our perception of identity. The idea came from things I have personally experienced and noticed in society, particularly how people are encouraged to change themselves to meet online expectations.
